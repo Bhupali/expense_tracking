@@ -1,0 +1,516 @@
+2025-09-05 15:28:15,408 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-05 15:30:05,764 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 15:42:43,323 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 15:44:56,427 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 15:45:57,061 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 16:30:02,144 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 16:30:02,255 - db_helper - INFO - Query Result: [{'id': 102, 'expense_date': datetime.date(2025, 9, 3), 'amount': 200.0, 'category': 'Cloths', 'notes': 'Outfit for us'}, {'id': 103, 'expense_date': datetime.date(2025, 9, 3), 'amount': 1500.0, 'category': 'Other', 'notes': 'for home'}, {'id': 104, 'expense_date': datetime.date(2025, 9, 3), 'amount': 1800.0, 'category': 'Study', 'notes': 'Library Fees'}]
+2025-09-05 16:31:27,296 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 16:31:27,323 - db_helper - INFO - Query Result: [{'id': 102, 'expense_date': datetime.date(2025, 9, 3), 'amount': 200.0, 'category': 'Cloths', 'notes': 'Outfit for us'}, {'id': 103, 'expense_date': datetime.date(2025, 9, 3), 'amount': 1500.0, 'category': 'Other', 'notes': 'for home'}, {'id': 104, 'expense_date': datetime.date(2025, 9, 3), 'amount': 1800.0, 'category': 'Study', 'notes': 'Library Fees'}]
+2025-09-05 16:37:31,639 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 17:23:04,164 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 17:40:56,028 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 17:51:19,478 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 17:51:50,557 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 17:51:50,598 - db_helper - INFO - fetch_expense_summary run with: ('2025-08-27', '2025-09-01')
+2025-09-05 19:21:27,353 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 19:21:27,505 - db_helper - INFO - fetch_expense_summary run with: ('2025-08-27', '2025-09-01')
+2025-09-05 19:56:21,143 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 19:56:21,270 - db_helper - INFO - fetch_expense_summary run with: ('2025-08-27', '2025-09-01')
+2025-09-05 20:06:46,863 - db_helper - INFO - Inserting Expense called date:2025-09-05, amount: 210, category:Transport, Notes:auto
+2025-09-05 20:06:46,916 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-05
+2025-09-05 20:06:46,929 - db_helper - INFO - fetch_expense_summary run with: ('2025-08-27', '2025-09-01')
+2025-09-05 20:07:46,495 - db_helper - INFO - Inserting Expense called date:2025-09-05, amount: 110, category:Transport, Notes:Uber
+2025-09-05 20:07:46,552 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-05
+2025-09-05 20:13:10,023 - db_helper - INFO - The function delete_by_date Run with: 2025-09-03
+2025-09-05 20:13:10,079 - db_helper - INFO - Inserting Expense called date:2025-09-03, amount: 225, category:Transport, Notes: Rain Uber
+2025-09-05 20:13:10,093 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 20:32:14,769 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 22:18:52,562 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 22:24:00,011 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 23:06:53,576 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 23:28:44,963 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 23:28:49,132 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 23:29:11,647 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 23:43:37,198 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-05
+2025-09-05 23:46:41,711 - db_helper - INFO - The function delete_by_date Run with: 2025-09-05
+2025-09-05 23:46:41,769 - db_helper - INFO - Inserting Expense called date:2025-09-05, amount: 110.0, category:Try, Notes:check all
+2025-09-05 23:46:41,784 - db_helper - INFO - Inserting Expense called date:2025-09-05, amount: 210.0, category:Try 2, Notes:check all 2
+2025-09-05 23:47:26,952 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-05 23:47:37,500 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-05 23:48:36,202 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-05 23:52:14,007 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-05
+2025-09-08 11:02:00,812 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-10 13:44:01,297 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 13:44:05,253 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-10 13:45:26,121 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 13:45:36,460 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-10 13:46:06,838 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-10 16:02:43,025 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-10 16:03:52,002 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-10 16:11:48,012 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 16:11:49,609 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-10 16:11:51,235 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-10 16:11:55,603 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-10 16:11:57,452 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 16:52:27,089 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-10 17:48:34,855 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 17:51:25,205 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 17:51:41,348 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 17:52:27,077 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 17:52:50,226 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 18:09:04,795 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 18:10:53,168 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 18:10:59,493 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 18:18:09,417 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 18:18:26,164 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 18:22:44,024 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 18:23:09,791 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 18:23:17,035 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 19:30:22,738 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-10 19:30:27,274 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-10 20:03:25,727 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 11:34:21,331 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 11:34:31,574 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 11:46:21,655 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 11:52:25,686 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 11:53:49,891 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 12:37:49,413 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 12:38:15,594 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 12:38:17,849 - db_helper - INFO - The function delete_by_date Run with: 2025-09-02
+2025-09-11 13:12:14,138 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 13:12:15,352 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 13:12:17,560 - db_helper - INFO - The function delete_by_date Run with: 2025-09-02
+2025-09-11 13:14:26,712 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 13:18:22,956 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 13:19:11,209 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 13:19:13,408 - db_helper - INFO - The function delete_by_date Run with: 2025-09-02
+2025-09-11 13:19:24,572 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 13:19:58,673 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:20:30,942 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:24:08,316 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:24:10,497 - db_helper - INFO - The function delete_by_date Run with: 2025-09-01
+2025-09-11 13:24:24,931 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:24:27,044 - db_helper - INFO - The function delete_by_date Run with: 2025-09-01
+2025-09-11 13:26:25,533 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 13:26:27,714 - db_helper - INFO - The function delete_by_date Run with: 2025-09-02
+2025-09-11 13:26:40,222 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 13:26:42,365 - db_helper - INFO - The function delete_by_date Run with: 2025-09-02
+2025-09-11 13:31:51,101 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 13:31:57,533 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:32:48,009 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-01
+2025-09-11 13:32:51,082 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-21
+2025-09-11 13:32:51,662 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-27
+2025-09-11 13:32:53,498 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-27
+2025-09-11 13:33:00,676 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-27
+2025-09-11 13:41:07,987 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:42:36,396 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:42:38,499 - db_helper - INFO - The function delete_by_date Run with: 2025-09-01
+2025-09-11 13:44:09,438 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:44:11,607 - db_helper - INFO - The function delete_by_date Run with: 2025-09-01
+2025-09-11 13:44:44,899 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:46:52,134 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:47:31,839 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:47:34,047 - db_helper - INFO - The function delete_by_date Run with: 2025-09-01
+2025-09-11 13:47:34,313 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:47:36,548 - db_helper - INFO - The function delete_by_date Run with: 2025-09-01
+2025-09-11 13:48:12,384 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:48:18,981 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 13:48:25,551 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 13:48:36,845 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-27
+2025-09-11 13:48:38,067 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-27
+2025-09-11 13:50:15,500 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-27
+2025-09-11 13:50:29,050 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-27
+2025-09-11 13:50:31,332 - db_helper - INFO - The function delete_by_date Run with: 2025-08-27
+2025-09-11 15:26:46,327 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 15:28:52,615 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 15:28:54,833 - db_helper - INFO - The function delete_by_date Run with: 2025-09-01
+2025-09-11 15:31:13,242 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 15:31:15,452 - db_helper - INFO - The function delete_by_date Run with: 2025-09-01
+2025-09-11 15:33:41,511 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 15:35:59,409 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-27
+2025-09-11 15:36:00,631 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-27
+2025-09-11 15:36:02,819 - db_helper - INFO - The function delete_by_date Run with: 2025-08-27
+2025-09-11 15:36:29,850 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-28
+2025-09-11 16:04:13,057 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 16:04:19,322 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-11 16:04:34,206 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-28
+2025-09-11 16:04:50,587 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-28
+2025-09-11 16:04:52,637 - db_helper - INFO - The function delete_by_date Run with: 2025-08-28
+2025-09-11 16:24:41,697 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-28
+2025-09-11 16:24:47,039 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-28
+2025-09-11 16:24:50,123 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-27
+2025-09-11 16:24:54,640 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-28
+2025-09-11 16:25:22,239 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-28
+2025-09-11 16:25:47,996 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-28
+2025-09-11 16:29:01,280 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-28
+2025-09-11 16:29:26,548 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-15
+2025-09-11 16:29:36,500 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-04
+2025-09-11 16:29:45,220 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-05
+2025-09-11 16:29:49,806 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-05
+2025-09-11 16:29:52,093 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-05
+2025-09-11 16:30:54,889 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 16:31:03,779 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-05
+2025-09-11 16:31:06,502 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-05
+2025-09-11 16:31:08,193 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-05
+2025-09-11 17:56:13,420 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-05
+2025-09-11 17:56:24,699 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-05
+2025-09-11 17:56:26,149 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-05
+2025-09-11 17:56:45,587 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-04
+2025-09-11 17:56:46,732 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-04
+2025-09-11 17:57:14,594 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-04
+2025-09-11 17:59:13,752 - db_helper - INFO - The function delete_by_date Run with: 2025-09-04
+2025-09-11 17:59:13,767 - db_helper - INFO - Inserting Expense called date:2025-09-04, amount: 2500.0, category:Home, Notes:Home Expenditure
+2025-09-11 17:59:13,785 - db_helper - INFO - Inserting Expense called date:2025-09-04, amount: 2200.0, category:Study, Notes:Tution Fees
+2025-09-11 17:59:13,797 - db_helper - INFO - Inserting Expense called date:2025-09-04, amount: 1800.0, category:Study, Notes:Lab Fees
+2025-09-11 18:00:01,434 - db_helper - INFO - The function delete_by_date Run with: 2025-09-04
+2025-09-11 18:00:01,449 - db_helper - INFO - Inserting Expense called date:2025-09-04, amount: 500.0, category:Home, Notes:Home Expenditure
+2025-09-11 18:00:01,458 - db_helper - INFO - Inserting Expense called date:2025-09-04, amount: 200.0, category:Study, Notes:Tution Fees
+2025-09-11 18:00:01,471 - db_helper - INFO - Inserting Expense called date:2025-09-04, amount: 180.0, category:Study, Notes:Lab Fees
+2025-09-11 18:00:36,893 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-04
+2025-09-11 18:01:02,430 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-04
+2025-09-11 18:36:59,171 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-04
+2025-09-11 18:37:01,234 - db_helper - INFO - The function delete_by_date Run with: 2025-09-04
+2025-09-11 18:38:22,887 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-11 18:38:29,951 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-04
+2025-09-11 18:38:42,054 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-05
+2025-09-11 18:39:50,898 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-04
+2025-09-12 12:33:14,948 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-12 12:34:05,338 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-12 12:42:33,359 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-04
+2025-09-12 12:42:49,262 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-05
+2025-09-12 13:27:15,422 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-12 13:27:36,443 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-12 13:34:20,992 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-12 13:34:24,563 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-12 13:34:28,607 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-12 13:34:31,209 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-12 13:34:34,193 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-12 13:34:37,044 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-12 13:34:39,165 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-12 13:34:41,247 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-12 13:34:49,911 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-12 13:37:13,624 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-12 13:38:41,323 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-12 13:38:49,677 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-04
+2025-09-12 13:38:55,126 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-05
+2025-09-12 13:51:24,015 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-05
+2025-09-12 13:51:28,492 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-06
+2025-09-12 13:53:43,345 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-06
+2025-09-12 13:53:45,436 - db_helper - INFO - The function delete_by_date Run with: 2025-09-06
+2025-09-12 13:53:45,445 - db_helper - INFO - Inserting Expense called date:2025-09-06, amount: 70.0, category:Food, Notes:burger
+2025-09-12 13:54:19,734 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-06
+2025-09-12 13:54:30,546 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-06
+2025-09-12 13:56:48,267 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-02
+2025-09-12 13:56:51,831 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-12 13:56:54,496 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-12 13:56:57,934 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-12 13:58:33,233 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-12 13:58:35,262 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-12 14:41:45,943 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-12 14:57:02,234 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-12 15:03:47,602 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-03
+2025-09-12 15:03:58,996 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-03
+2025-09-12 15:04:01,048 - db_helper - INFO - The function delete_by_date Run with: 2024-08-03
+2025-09-12 15:04:01,067 - db_helper - INFO - Inserting Expense called date:2024-08-03, amount: 15.0, category:Other, Notes:Coffee
+2025-09-12 15:04:57,656 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-03
+2025-09-12 15:05:13,356 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-03
+2025-09-15 11:27:46,803 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-15 11:38:40,288 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-15 11:39:00,855 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-15 11:40:48,890 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-15 11:40:50,953 - db_helper - INFO - The function delete_by_date Run with: 2024-08-02
+2025-09-15 11:40:50,980 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 101.0, category:Shopping, Notes:Clothes
+2025-09-15 11:43:52,125 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-15 11:44:47,156 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-15 11:44:49,290 - db_helper - INFO - The function delete_by_date Run with: 2024-08-02
+2025-09-15 11:44:49,309 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 101.0, category:Shopping, Notes:Clothes
+2025-09-15 11:44:49,320 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 201.0, category:Cloths, Notes:for me
+2025-09-15 11:44:49,329 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 110.0, category:Electronics, Notes:Home
+2025-09-15 11:44:49,342 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 210.0, category:Rent, Notes:uber
+2025-09-15 11:44:49,353 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 50.0, category:Other, Notes:some kharcha..
+2025-09-15 11:45:31,066 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-15 11:45:33,185 - db_helper - INFO - The function delete_by_date Run with: 2024-08-02
+2025-09-15 11:45:33,196 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 101.0, category:Shopping, Notes:Clothes
+2025-09-15 11:45:33,205 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 201.0, category:Cloths, Notes:for me
+2025-09-15 11:45:33,218 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 110.0, category:Electronics, Notes:Home
+2025-09-15 11:45:33,228 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 210.0, category:Rent, Notes:uber
+2025-09-15 11:45:33,239 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 50.0, category:Other, Notes:some kharcha..
+2025-09-15 11:45:56,731 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-15 11:46:20,097 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-15 11:46:22,153 - db_helper - INFO - The function delete_by_date Run with: 2024-08-02
+2025-09-15 11:46:22,169 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 101.0, category:Shopping, Notes:Clothes
+2025-09-15 11:46:22,179 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 201.0, category:Cloths, Notes:for me
+2025-09-15 11:46:22,189 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 110.0, category:Electronics, Notes:Home
+2025-09-15 11:46:22,199 - db_helper - INFO - Inserting Expense called date:2024-08-02, amount: 210.0, category:Rent, Notes:uber
+2025-09-15 12:13:31,242 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-15 16:53:50,435 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-15 16:55:38,041 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-15 17:55:43,020 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-15 19:07:46,965 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-15 19:07:49,928 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-15 19:07:50,919 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-15 19:08:04,171 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-15 19:08:06,342 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-15 19:21:19,260 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-15 19:21:23,651 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-15 19:21:26,500 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-15 19:23:00,741 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-15 19:23:04,131 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-15 19:23:06,748 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-03
+2025-09-15 19:23:08,685 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-04
+2025-09-15 19:23:12,786 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-02
+2025-09-15 19:23:22,203 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-15 19:23:31,418 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-15 19:23:33,505 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-15 19:23:36,915 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-15 19:23:38,426 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-16 11:31:33,075 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 11:31:51,893 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-16 11:32:08,775 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-16 11:32:11,586 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-16 11:32:15,006 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-02
+2025-09-16 12:14:38,791 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 12:14:45,418 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 12:14:47,656 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 12:14:48,596 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 12:15:51,459 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 12:15:57,506 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 12:15:59,751 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 12:17:51,752 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 12:59:38,503 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 12:59:40,636 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:00:51,892 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:00:57,128 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:00:58,923 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:00:59,902 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:01:01,961 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:01:25,944 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:01:46,977 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:10:31,879 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:10:40,426 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:10:42,078 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:10:45,186 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:10:47,252 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:11:04,667 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:11:14,202 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:14:48,759 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:14:50,829 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:15:30,841 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:15:35,111 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:15:37,185 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:18:32,052 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:18:34,099 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:19:37,300 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:19:39,350 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:20:26,285 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:20:28,355 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:22:16,992 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:22:19,030 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:22:57,985 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:23:02,096 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:23:04,171 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 13:30:39,110 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:30:44,059 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:30:46,344 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:30:47,191 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 13:30:49,253 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 14:26:42,736 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:26:43,733 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:26:45,806 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 14:28:09,268 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 14:28:50,384 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:28:54,542 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:28:56,616 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 14:33:31,612 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:33:35,979 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:33:36,476 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:33:38,553 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 14:34:35,717 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:34:42,960 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:34:45,046 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 14:37:14,785 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 14:38:30,396 - db_helper - INFO - fetch_expenses_for_date function with:2024-08-05
+2025-09-16 14:39:09,818 - db_helper - INFO - The function delete_by_date Run with: 2024-08-05
+2025-09-16 14:39:09,859 - db_helper - INFO - Inserting Expense called date:2024-08-05, amount: 110.0, category:Food, Notes:Take some Fruits
+2025-09-16 14:40:57,421 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:41:01,473 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:41:03,523 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 14:57:50,519 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:57:55,685 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:57:57,239 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:57:58,161 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 14:58:00,229 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:23:54,850 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:24:02,548 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:24:04,619 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:24:53,409 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:26:56,155 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:29:22,736 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:30:27,750 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:30:30,982 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:32:58,709 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:33:02,849 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:33:07,163 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:33:08,834 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:33:11,866 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:33:13,922 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:35:07,170 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:35:11,826 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:35:13,900 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:37:14,692 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:37:16,756 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:38:51,366 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:38:57,280 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:39:03,127 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:39:06,467 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:39:08,522 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:40:27,719 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:40:31,994 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:40:34,472 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:40:36,533 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:42:26,239 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:42:46,047 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:42:51,128 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:42:53,830 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:42:55,878 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:43:23,663 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:43:25,484 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:43:29,165 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:43:31,216 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:44:20,208 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:44:23,178 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:44:25,236 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:45:52,560 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:45:56,386 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:45:58,443 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:48:01,990 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:48:48,425 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:50:01,209 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:50:05,869 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:50:09,137 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:50:11,199 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:50:40,158 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:50:43,984 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:50:46,049 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:50:56,951 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:50:59,022 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:52:10,824 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:52:13,329 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:52:17,270 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:52:19,348 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 15:52:49,462 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 15:52:51,515 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 16:02:27,293 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 16:02:29,368 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 16:02:36,254 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 16:02:38,299 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 16:05:15,675 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 16:05:19,737 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 16:05:21,792 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 16:30:52,591 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 16:47:54,344 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-05
+2025-09-16 16:48:01,535 - db_helper - INFO - fetch_expenses_for_date function with:2025-08-05
+2025-09-16 16:48:09,317 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-05
+2025-09-16 16:52:23,542 - db_helper - INFO - The function delete_by_date Run with: 2025-09-16
+2025-09-16 16:52:23,553 - db_helper - INFO - Inserting Expense called date:2025-09-16, amount: 120.0, category:Food, Notes:Apple
+2025-09-16 16:52:23,582 - db_helper - INFO - Inserting Expense called date:2025-09-16, amount: 50.0, category:Food, Notes:Gauva
+2025-09-16 16:52:53,208 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-16
+2025-09-16 16:55:38,053 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 16:55:42,243 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 16:55:44,292 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:02:48,915 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:02:53,557 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:02:54,594 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:02:56,649 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:07:43,560 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:07:49,568 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:07:51,612 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:08:53,914 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:08:55,979 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:09:02,255 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:09:04,065 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:09:06,141 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:09:06,316 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:09:08,378 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:09:08,580 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:09:10,647 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:09:55,957 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:09:58,030 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:10:35,758 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:10:39,775 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:10:41,831 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:16:07,337 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:16:10,660 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:16:12,703 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:21:15,600 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:21:19,937 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:21:21,993 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:28:00,364 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:28:06,099 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:28:08,199 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:29:19,180 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:29:22,458 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:29:24,519 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:38:31,986 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:38:36,497 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:38:38,562 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:40:16,957 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:40:20,629 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:40:22,692 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 17:41:32,170 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:41:36,412 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 17:41:38,477 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-16 18:31:24,136 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 18:36:55,352 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 18:37:31,063 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 18:39:07,007 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 18:41:20,110 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 19:30:37,968 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-16 19:30:40,181 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-16 19:34:08,707 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-16 19:34:16,486 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 10:52:44,790 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 10:55:44,598 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 10:55:46,762 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 10:55:53,320 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 10:55:55,595 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-17 10:55:58,033 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 12:07:10,243 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 12:07:12,667 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 12:08:04,528 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 12:10:47,280 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 12:10:49,493 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 12:12:31,266 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 12:12:33,494 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 12:28:25,890 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 12:28:27,947 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 12:33:11,269 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 12:33:13,343 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 12:36:03,748 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 12:36:05,815 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 12:41:25,692 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 12:41:27,768 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 12:41:47,994 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 12:41:50,042 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-17 12:41:52,788 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 13:02:15,207 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 13:02:17,267 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 13:03:13,877 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 13:03:15,921 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-17 13:03:17,985 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 13:06:28,036 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 13:06:30,093 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 13:06:58,454 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 13:07:00,564 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 13:07:42,376 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 13:07:44,460 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 13:08:21,816 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 13:08:23,873 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-17 13:08:33,797 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-17 13:08:35,843 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-18 11:30:28,674 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-18 11:30:31,282 - db_helper - INFO - fetch_expense_summary run with: (datetime.date(2024, 8, 1), datetime.date(2024, 8, 5))
+2025-09-18 11:30:33,971 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
+2025-09-19 12:15:28,065 - db_helper - INFO - fetch_expenses_for_date function with:2025-09-01
+2025-09-19 12:15:30,358 - db_helper - INFO - Fetch Data By Months run with: fetch_monthly_summary Function:
